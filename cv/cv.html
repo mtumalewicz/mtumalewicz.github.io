@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Mikołaj Tumalewicz — CV</title>
+  <meta name="author" content="Mikołaj Tumalewicz">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+  <style>
+    /* Source for assets/mikolaj-tumalewicz-cv.pdf — print with headless Chrome (A4). */
+    @page { size: A4; margin: 15mm 18mm 14mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    :root {
+      --ink: #111827;
+      --text: #374151;
+      --muted: #6b7280;
+      --blue: #2563eb;
+      --rule: #e5e7eb;
+      --panel: #f8fafc;
+    }
+    body {
+      font: 400 9.5pt/1.45 Inter, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      font-feature-settings: "cv11", "ss01";
+    }
+    @media screen {
+      body { background: #e5e7eb; padding: 24px 0; }
+      .page { max-width: 210mm; margin: 0 auto; background: #fff; padding: 15mm 18mm; box-shadow: 0 4px 24px #0002; }
+    }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    /* header */
+    .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-bottom: 12pt; border-bottom: 2.5pt solid var(--blue); }
+    .name { font: 700 25pt/1.1 Inter, sans-serif; letter-spacing: -.015em; color: var(--ink); }
+    .role { margin-top: 6pt; font: 500 13pt/1.2 Inter, sans-serif; color: var(--blue); }
+    .contact { text-align: right; font-size: 9.5pt; line-height: 1.75; color: var(--muted); }
+    .contact a.link { color: var(--blue); }
+
+    .summary {
+      margin-top: 12pt;
+      padding: 9pt 13pt;
+      background: var(--panel);
+      border-left: 3pt solid var(--blue);
+      border-radius: 0 5pt 5pt 0;
+      font-size: 10pt;
+      line-height: 1.55;
+      color: var(--text);
+    }
+
+    /* sections */
+    h2 {
+      margin: 15pt 0 8pt;
+      padding-bottom: 4pt;
+      border-bottom: 1.5pt solid var(--rule);
+      font: 700 11pt/1.2 Inter, sans-serif;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--ink);
+      break-after: avoid;
+    }
+
+    /* key impact */
+    .impact { display: grid; gap: 4pt; }
+    .impact > div { display: grid; grid-template-columns: 30mm 1fr; gap: 10pt; }
+    .impact dt { font-weight: 600; color: var(--ink); }
+
+    /* skills */
+    .skills { display: grid; grid-template-columns: 28mm 1fr 28mm 1fr; gap: 5pt 12pt; }
+    .skills dt { font-weight: 600; color: var(--ink); }
+
+    /* experience */
+    .job { margin-top: 10pt; }
+    .job:first-of-type { margin-top: 0; }
+    .job.compact { break-inside: avoid; }
+    .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; break-after: avoid; }
+    .job-head h3 { font: 600 11pt/1.3 Inter, sans-serif; color: var(--ink); }
+    .job-head .org { color: var(--blue); }
+    .date { flex: none; font-size: 9.5pt; color: var(--muted); }
+    .loc { margin: 1pt 0 5pt; font-size: 9.5pt; color: var(--muted); break-after: avoid; }
+    .group { break-inside: avoid; margin-top: 6pt; }
+    .group h4 { font: 600 9.5pt/1.3 Inter, sans-serif; color: var(--ink); margin-bottom: 2pt; }
+
+    /* native markers keep the PDF text layer in reading order (positioned pseudo-bullets don't) */
+    .bullets, .certs { list-style: disc; padding-left: 11pt; }
+    .bullets li { margin-top: 1.5pt; padding-left: 1pt; }
+    .bullets li::marker { color: var(--muted); font-size: .75em; }
+
+    /* projects */
+    .projects { display: grid; gap: 5pt; }
+    .projects li { break-inside: avoid; }
+    .projects b { font-weight: 600; color: var(--ink); }
+
+    /* education + certs */
+    .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22pt; break-inside: avoid; }
+    .edu-name { font-weight: 600; color: var(--ink); }
+    .edu-meta { color: var(--muted); }
+    .certs li { margin-top: 2pt; padding-left: 1pt; }
+    .certs li:first-child { margin-top: 0; }
+    .certs li::marker { color: var(--blue); font-size: .75em; }
+    .certs .meta { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="head">
+      <div>
+        <h1 class="name">Mikołaj Tumalewicz</h1>
+        <p class="role">DevOps / Platform Engineer</p>
+      </div>
+      <div class="contact">
+        <a href="mailto:mikolaj.tumalewicz@gmail.com">mikolaj.tumalewicz@gmail.com</a><br>
+        Wrocław, Poland<br>
+        <a class="link" href="https://www.linkedin.com/in/mtumalewicz">linkedin.com/in/mtumalewicz</a>
+      </div>
+    </header>
+
+    <p class="summary">
+      DevOps/Platform Engineer with 10+ years of experience in cloud infrastructure, Kubernetes,
+      and CI/CD automation. Specialized in designing production-grade GCP infrastructure,
+      implementing GitOps practices, and building scalable ML/AI platforms. Strong background in
+      banking, data centers, and SaaS environments.
+    </p>
+
+    <h2>Key impact</h2>
+    <dl class="impact">
+      <div><dt>Cost</dt><dd>Migrated production GKE from Autopilot to Standard clusters, cutting Kubernetes costs by ~40%</dd></div>
+      <div><dt>Developer experience</dt><dd>Merge-to-deploy GitOps with ArgoCD; CI moved from Jenkins to GitHub Actions on Ubicloud runners; reusable Pulumi helpers make new infrastructure quick to add</dd></div>
+      <div><dt>Reliability</dt><dd>Zero-downtime CloudSQL PostgreSQL migrations with Database Migration Service</dd></div>
+      <div><dt>Security</dt><dd>Keyless CI — Workload Identity Federation in every pipeline, no long-lived service account keys</dd></div>
+      <div><dt>Resilience</dt><dd>Temporal workflow orchestration with multi-cluster failover</dd></div>
+    </dl>
+
+    <h2>Technical skills</h2>
+    <dl class="skills">
+      <dt>Cloud &amp; Infra</dt><dd>GCP (GKE, CloudSQL, BigQuery, IAM), OpenShift</dd>
+      <dt>Kubernetes</dt><dd>GKE, ArgoCD, Helm, Traefik, Ray, HPA</dd>
+      <dt>IaC &amp; Automation</dt><dd>Pulumi (TypeScript), Ansible, Packer</dd>
+      <dt>CI/CD</dt><dd>GitHub Actions, Jenkins DSL, ArgoCD</dd>
+      <dt>Databases</dt><dd>PostgreSQL, BigQuery, ClickHouse</dd>
+      <dt>Monitoring</dt><dd>Grafana, GCP Monitoring, Sentry</dd>
+      <dt>Networking</dt><dd>Cloudflare, Load Balancers, VPC, Tailscale</dd>
+      <dt>Languages</dt><dd>TypeScript, Python, Bash, Elixir, Rust</dd>
+    </dl>
+
+    <h2>Experience</h2>
+
+    <article class="job">
+      <header class="job-head">
+        <h3><span class="org">SurferSEO</span> — DevOps / Platform Engineer</h3>
+        <span class="date">Jul 2021 – Present</span>
+      </header>
+      <p class="loc">Wrocław, Poland (Remote)</p>
+
+      <section class="group">
+        <h4>Kubernetes &amp; GitOps</h4>
+        <ul class="bullets">
+          <li>Designed and maintained production GKE clusters serving millions of requests</li>
+          <li>Migrated production GKE from Autopilot to Standard, cutting Kubernetes costs by ~40%</li>
+          <li>Established GitOps for microservices with ArgoCD, Traefik ingress, and SSO middleware</li>
+          <li>Set up Temporal workflow orchestration with multi-cluster failover</li>
+        </ul>
+      </section>
+      <section class="group">
+        <h4>Infrastructure as Code (Pulumi/TypeScript)</h4>
+        <ul class="bullets">
+          <li>Implemented IaC for entire GCP infrastructure</li>
+          <li>Created reusable interfaces/helpers for easier infrastructure maintenance and to speed up infrastructure scalability</li>
+          <li>Automated drift detection with weekly monitoring and Slack notifications</li>
+        </ul>
+      </section>
+      <section class="group">
+        <h4>Jenkins DSL &amp; CI/CD Migration</h4>
+        <ul class="bullets">
+          <li>Built Jenkins DSL jobs generator pattern for automated job creation</li>
+          <li>Migrated CI from Jenkins to GitHub Actions with IAM Workload Identity Federation</li>
+          <li>Moved CI onto Ubicloud runners</li>
+          <li>Managed Jenkins agents: RAM/disk optimization, deployer configuration</li>
+        </ul>
+      </section>
+      <section class="group">
+        <h4>Packer &amp; Ansible Automation</h4>
+        <ul class="bullets">
+          <li>Built Debian 11 base images and deep learning images (CUDA, PyTorch, TensorFlow)</li>
+          <li>Weekly drift checks for production servers; provisioning playbooks for ML services</li>
+          <li>Fixed OpenSSH 9+ compatibility issues for Ansible provisioner</li>
+          <li>Configured cgroup v2 for GPU services; deployed ops-agent fleet-wide</li>
+          <li>Automated infrastructure backup and disaster recovery</li>
+        </ul>
+      </section>
+      <section class="group">
+        <h4>GPU Autoscaling &amp; ML Infrastructure</h4>
+        <ul class="bullets">
+          <li>Implemented GPU utilization and memory-based autoscaling for ML services</li>
+          <li>Created custom AppUtilization metric for ML applications scaling</li>
+          <li>Configured A100 GPU stacks</li>
+          <li>Set up Ray clusters for distributed ML</li>
+        </ul>
+      </section>
+      <section class="group">
+        <h4>Messaging &amp; Data</h4>
+        <ul class="bullets">
+          <li>RabbitMQ migration to CloudAMQP, VPC peering and custom migration</li>
+          <li>BigQuery data migration and permissions management</li>
+          <li>Managed CloudSQL PostgreSQL instances with DMS for zero-downtime migrations</li>
+        </ul>
+      </section>
+      <section class="group">
+        <h4>DNS &amp; TLS Certificates</h4>
+        <ul class="bullets">
+          <li>Cloudflare DNS management and zone rules</li>
+          <li>Custom CoreDNS paired with Tailscale routing</li>
+          <li>Automatic provisioning of Let's Encrypt certificates</li>
+        </ul>
+      </section>
+      <section class="group">
+        <h4>Security &amp; Access Management</h4>
+        <ul class="bullets">
+          <li>Implemented IAM Workload Identity Federation across all CI pipelines</li>
+          <li>Automated employee onboarding and offboarding processes</li>
+          <li>DKIM/SPF configuration for email domains</li>
+          <li>Conditional IAM access policies</li>
+          <li>SSO integration for Temporal UI and Grafana</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="job compact">
+      <header class="job-head">
+        <h3><span class="org">Inetum</span> — System Administrator / DevOps</h3>
+        <span class="date">May 2020 – Jul 2021</span>
+      </header>
+      <p class="loc">Wrocław, Poland (Contract)</p>
+      <ul class="bullets">
+        <li>Managed OpenShift applications in regulated banking environment</li>
+        <li>Created CI/CD pipelines; implemented Ansible automation</li>
+        <li>Carried out production deployments with strict change management</li>
+        <li>Managed legacy banking systems</li>
+      </ul>
+    </article>
+
+    <article class="job compact">
+      <header class="job-head">
+        <h3><span class="org">dynak.com</span> — DevOps / SysOps</h3>
+        <span class="date">Apr 2019 – Mar 2022</span>
+      </header>
+      <p class="loc">Wrocław, Poland (Contract/Freelance)</p>
+      <ul class="bullets">
+        <li>Linux servers administration for CI/CD environment and client workers for the app</li>
+        <li>Built CI/CD pipelines for testing and production environments</li>
+        <li>Developed smart office application infrastructure; automated daily operations</li>
+        <li>Integrations with Slack/Mattermost</li>
+        <li>Implemented company processes (work hours, managing permissions for devs and clients)</li>
+      </ul>
+    </article>
+
+    <article class="job compact">
+      <header class="job-head">
+        <h3><span class="org">Opera Software AS</span> — System Administrator</h3>
+        <span class="date">Feb 2018 – Apr 2020</span>
+      </header>
+      <p class="loc">Wrocław, Poland (Full-time)</p>
+      <ul class="bullets">
+        <li>Managed and improved data center infrastructure (VMs and bare metal) across multiple environments</li>
+        <li>Managed office and data center networks to provision and supervise infrastructure and software across projects, along with device management for Opera employees</li>
+        <li>Custom solution to provision and manage macOS systems for developers</li>
+        <li>Hardware logistics and provisioning — from transport into the data center, through physical rack setup, network and BMC configuration, to OS preparation for use in the end product</li>
+      </ul>
+    </article>
+
+    <article class="job compact">
+      <header class="job-head">
+        <h3><span class="org">dynak.net</span> — Freelancer</h3>
+        <span class="date">Apr 2017 – Mar 2019</span>
+      </header>
+      <ul class="bullets" style="margin-top: 4pt">
+        <li>JavaScript development; server deployment automation via Ansible</li>
+      </ul>
+    </article>
+
+    <article class="job compact">
+      <header class="job-head">
+        <h3><span class="org">Politechnika Wrocławska</span> — System Administrator</h3>
+        <span class="date">Sep 2015 – Feb 2018</span>
+      </header>
+      <p class="loc">Wrocław, Poland (Part-time)</p>
+      <ul class="bullets">
+        <li>Administered university IT infrastructure</li>
+        <li>User management via Perl scripts interacting with LDAP</li>
+        <li>Administration of Solaris and Sun Ray Server legacy systems, with migration to Linux</li>
+      </ul>
+    </article>
+
+    <h2>Key projects</h2>
+    <ul class="projects">
+      <li><b>Kubernetes Platform</b> — Built staging/production GKE clusters and moved production from Autopilot to Standard, cutting costs by ~40%; configured microservices with HPA and Ray clusters for distributed ML</li>
+      <li><b>Jenkins DSL Automation</b> — Built a jobs generator pattern using Groovy DSL, automated Ansible/Packer pipelines</li>
+      <li><b>GPU Autoscaling</b> — GPU utilization/memory-based autoscaling, custom metrics, A100 stack configuration</li>
+      <li><b>CI/CD Modernization</b> — Moved CI from Jenkins to GitHub Actions with IAM Workload Identity Federation and Ubicloud runners</li>
+    </ul>
+
+    <div class="duo">
+      <section>
+        <h2>Education</h2>
+        <p class="edu-name">Politechnika Wrocławska</p>
+        <p class="edu-meta">Wrocław University of Technology, 2014 – 2019</p>
+      </section>
+      <section>
+        <h2>Certifications</h2>
+        <ul class="certs">
+          <li>Docker Masters — Entrypoint <span class="meta">(infoShare Academy, 2022)</span></li>
+          <li>Praktyczne Aspekty Rozwoju Oprogramowania <span class="meta">(Nokia, 2016)</span></li>
+          <li>Sekurak Hacking Party <span class="meta">(Securitum)</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

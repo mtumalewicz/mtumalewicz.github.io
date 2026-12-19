@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en" data-theme="modern" data-post="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mikołaj Tumalewicz — DevOps / Platform Engineer</title>
+  <meta name="description" content="DevOps / Platform Engineer with 10+ years in cloud infrastructure, Kubernetes and CI/CD automation. Production-grade GCP, GitOps and ML/AI platforms. Wrocław, Poland.">
+  <meta name="theme-color" content="#09090b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mikołaj Tumalewicz — DevOps / Platform Engineer">
+  <meta property="og:description" content="10+ years in cloud infrastructure, Kubernetes and CI/CD automation. GCP, GitOps, ML/AI platforms.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('mt-theme'); if (t === 'modern' || t === 'mono') d.dataset.theme = t;
+        var p = localStorage.getItem('mt-post'); if (p === 'on' || p === 'off') d.dataset.post = p;
+      } catch (e) {}
+    })();
+  </script>
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="post" aria-hidden="true"><div class="post-beam"></div></div>
+
+  <!-- ─────────────────────────── TOP BAR ─────────────────────────── -->
+  <header class="topbar" id="top">
+    <div class="topbar-inner">
+      <a class="brand" href="#profile" aria-label="Mikołaj Tumalewicz — back to top">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7 53.6 19.5v25L32 57 10.4 44.5v-25Z" fill="none" stroke="currentColor" stroke-width="4"/><path class="brand-m" d="M22 42V23l10 11 10-11v19" fill="none" stroke-width="5" stroke-linecap="square"/></svg>
+        <span class="brand-name">Mikołaj Tumalewicz</span>
+      </a>
+
+      <div class="top-menu" id="top-menu">
+        <nav class="top-nav" aria-label="Sections">
+          <a href="#profile"><span class="n">01</span>Profile</a>
+          <a href="#skills"><span class="n">02</span>Skills</a>
+          <a href="#experience"><span class="n">03</span>Experience</a>
+          <a href="#projects"><span class="n">04</span>Projects</a>
+          <a href="#contact"><span class="n">05</span>Contact</a>
+        </nav>
+        <div class="top-controls">
+          <div class="clock" title="Local time in Wrocław">
+            <span class="clock-lbl">WRO</span>
+            <time id="clock">--:--:--</time>
+            <span id="clock-tz" class="clock-lbl">CET</span>
+          </div>
+          <div class="theme-seg" role="group" aria-label="Colour theme">
+            <button type="button" data-set-theme="modern" aria-pressed="true">Colour</button>
+            <button type="button" data-set-theme="mono" aria-pressed="false">Mono</button>
+          </div>
+          <button type="button" class="post-toggle" data-toggle-post aria-pressed="false">
+            <span class="post-dot" aria-hidden="true"></span>CRT effect
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="top-menu">
+        <span class="menu-icon" aria-hidden="true"></span>Menu
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ─────────────────────────── 01 PROFILE ─────────────────────────── -->
+    <section id="profile" class="hero" aria-labelledby="hero-name">
+      <div class="hexfield" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-card reveal">
+          <span class="tick tl" aria-hidden="true"></span><span class="tick tr" aria-hidden="true"></span>
+          <span class="tick bl" aria-hidden="true"></span><span class="tick br" aria-hidden="true"></span>
+
+          <div class="hero-top">
+            <span class="hero-ep">Wrocław, Poland</span>
+            <span class="badge" data-variant="live"><span class="pulse" aria-hidden="true"></span>Currently at SurferSEO</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-name">
+            <span class="hero-en">Mikołaj Tumalewicz</span>
+          </h1>
+          <p class="hero-role">DevOps <span class="slash">/</span> Platform Engineer</p>
+
+          <p class="boot" aria-hidden="true"><span class="boot-prompt">&gt;</span> <span id="boot-line">whoami</span><span class="caret">_</span></p>
+
+          <p class="hero-desc">
+            DevOps/Platform Engineer with 10+ years of experience in cloud infrastructure, Kubernetes,
+            and CI/CD automation. Specialized in designing production-grade GCP infrastructure,
+            implementing GitOps practices, and building scalable ML/AI platforms. Strong background in
+            banking, data centers, and SaaS environments.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" data-variant="primary" href="#contact">Get in touch</a>
+            <a class="btn" data-variant="nominal" href="https://www.linkedin.com/in/mtumalewicz" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="btn" href="assets/mikolaj-tumalewicz-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-side" aria-label="At a glance">
+          <div class="card reveal">
+            <div class="card-head">
+              <span>Years in IT</span>
+            </div>
+            <div class="card-body">
+              <div class="readout">
+                <span class="readout-val" id="years">11.2</span>
+                <span class="readout-unit">yrs</span>
+              </div>
+              <p class="readout-meta">Since September 2015</p>
+              <div class="life" id="life" aria-hidden="true"></div>
+              <div class="life-axis" aria-hidden="true"><span>2015</span><span id="life-end">2026</span></div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-head">
+              <span>At a glance</span>
+            </div>
+            <dl class="kv">
+              <div><dt>Location</dt><dd>Wrocław, PL</dd></div>
+              <div><dt>Work mode</dt><dd>Remote</dd></div>
+              <div><dt>Main cloud</dt><dd>GCP</dd></div>
+              <div><dt>Employer</dt><dd>SurferSEO</dd></div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Impact -->
+      <div class="wrap">
+        <h2 class="impact-heading" id="impact-title">Impact at SurferSEO</h2>
+        <ul class="impact-grid" aria-labelledby="impact-title">
+          <li class="impact reveal" data-size="lg">
+            <div class="impact-top"><span>Cost</span><span class="impact-tag">GKE</span></div>
+            <p class="impact-val" data-tone="accent">~40% lower cost</p>
+            <p class="impact-desc">Migrated production GKE from Autopilot to Standard clusters and brought the Kubernetes bill down.</p>
+          </li>
+          <li class="impact reveal" data-size="lg">
+            <div class="impact-top"><span>Developer experience</span><span class="impact-tag">ArgoCD · GitHub Actions</span></div>
+            <p class="impact-val" data-tone="blue">Merge to deploy</p>
+            <p class="impact-desc">Services deploy through Git with ArgoCD. CI moved from Jenkins to GitHub Actions on Ubicloud runners, and reusable Pulumi helpers make new infrastructure quick to add.</p>
+          </li>
+          <li class="impact reveal">
+            <div class="impact-top"><span>Reliability</span><span class="impact-tag">DMS</span></div>
+            <p class="impact-val">Zero downtime</p>
+            <p class="impact-desc">CloudSQL PostgreSQL migrations run through Database Migration Service without taking services offline.</p>
+          </li>
+          <li class="impact reveal">
+            <div class="impact-top"><span>Security</span><span class="impact-tag">WIF</span></div>
+            <p class="impact-val">Keyless CI</p>
+            <p class="impact-desc">Workload Identity Federation in every CI pipeline, so there are no long-lived service account keys to leak or rotate.</p>
+          </li>
+          <li class="impact reveal">
+            <div class="impact-top"><span>Resilience</span><span class="impact-tag">Temporal</span></div>
+            <p class="impact-val">Multi-cluster failover</p>
+            <p class="impact-desc">Temporal workflow orchestration set up to fail over between clusters.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── 02 SKILLS ─────────────────────────── -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker"><span class="sec-num">02</span> Skills</p>
+          <div class="sec-title-row">
+            <h2 class="sec-title" id="skills-title">Technical skills</h2>
+          </div>
+        </header>
+
+        <div class="triad" aria-label="Focus areas">
+          <article class="chamber reveal">
+            <p class="chamber-code">Focus area 01</p>
+            <h3 class="chamber-name">Platform</h3>
+            <p class="chamber-desc">GKE · ArgoCD · Helm · Traefik · GitOps</p>
+            <p class="chamber-verdict">In production</p>
+          </article>
+          <article class="chamber reveal">
+            <p class="chamber-code">Focus area 02</p>
+            <h3 class="chamber-name">Automation</h3>
+            <p class="chamber-desc">Pulumi · Ansible · Packer · GitHub Actions</p>
+            <p class="chamber-verdict">In production</p>
+          </article>
+          <article class="chamber reveal">
+            <p class="chamber-code">Focus area 03</p>
+            <h3 class="chamber-name">ML Infrastructure</h3>
+            <p class="chamber-desc">GPU autoscaling · A100 · Ray clusters</p>
+            <p class="chamber-verdict">In production</p>
+          </article>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-head">
+            <span>Skills by area</span>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr><th scope="col">Area</th><th scope="col">Tools</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Cloud &amp; Infra</th>
+                  <td><ul class="chips"><li>GCP</li><li>GKE</li><li>CloudSQL</li><li>BigQuery</li><li>IAM</li><li>OpenShift</li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Kubernetes</th>
+                  <td><ul class="chips"><li>GKE</li><li>ArgoCD</li><li>Helm</li><li>Traefik</li><li>Ray</li><li>HPA</li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">IaC &amp; Automation</th>
+                  <td><ul class="chips"><li>Pulumi (TypeScript)</li><li>Ansible</li><li>Packer</li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">CI/CD</th>
+                  <td><ul class="chips"><li>GitHub Actions</li><li>Jenkins DSL</li><li>ArgoCD</li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Databases</th>
+                  <td><ul class="chips"><li>PostgreSQL</li><li>BigQuery</li><li>ClickHouse</li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Monitoring</th>
+                  <td><ul class="chips"><li>Grafana</li><li>GCP Monitoring</li><li>Sentry</li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Networking</th>
+                  <td><ul class="chips"><li>Cloudflare</li><li>Load Balancers</li><li>VPC</li><li>Tailscale</li></ul></td>
+                </tr>
+                <tr>
+                  <th scope="row">Languages</th>
+                  <td><ul class="chips"><li>TypeScript</li><li>Python</li><li>Bash</li><li>Elixir</li><li>Rust</li></ul></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── 03 EXPERIENCE ─────────────────────────── -->
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker"><span class="sec-num">03</span> Experience</p>
+          <div class="sec-title-row">
+            <h2 class="sec-title" id="experience-title">Work history</h2>
+          </div>
+        </header>
+
+        <div class="card timeline reveal">
+          <div class="card-head">
+            <span>Timeline</span>
+          </div>
+          <div class="card-body">
+            <div class="tl" id="timeline">
+              <div class="tl-row" data-start="2021-07" data-end="now" data-kind="active"><span class="tl-label">SurferSEO</span><span class="tl-track"><span class="tl-bar"></span></span></div>
+              <div class="tl-row" data-start="2020-05" data-end="2021-07" data-kind="contract"><span class="tl-label">Inetum</span><span class="tl-track"><span class="tl-bar"></span></span></div>
+              <div class="tl-row" data-start="2019-04" data-end="2022-03" data-kind="contract"><span class="tl-label">dynak.com</span><span class="tl-track"><span class="tl-bar"></span></span></div>
+              <div class="tl-row" data-start="2018-02" data-end="2020-04" data-kind="staff"><span class="tl-label">Opera Software</span><span class="tl-track"><span class="tl-bar"></span></span></div>
+              <div class="tl-row" data-start="2017-04" data-end="2019-03" data-kind="contract"><span class="tl-label">dynak.net</span><span class="tl-track"><span class="tl-bar"></span></span></div>
+              <div class="tl-row" data-start="2015-09" data-end="2018-02" data-kind="staff"><span class="tl-label">Politechnika Wr.</span><span class="tl-track"><span class="tl-bar"></span></span></div>
+              <div class="tl-axis"><span class="tl-label"></span><span class="tl-ticks" id="tl-ticks"></span></div>
+            </div>
+            <ul class="legend">
+              <li><i data-kind="active"></i>Current</li>
+              <li><i data-kind="staff"></i>Employment</li>
+              <li><i data-kind="contract"></i>Contract / freelance</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="entries">
+          <!-- SurferSEO -->
+          <details class="entry reveal" open>
+            <summary>
+              <span class="entry-num">01</span>
+              <span class="entry-main">
+                <span class="entry-org">SurferSEO</span>
+                <span class="entry-role">DevOps / Platform Engineer</span>
+              </span>
+              <span class="entry-meta">
+                <span class="badge" data-variant="live"><span class="pulse" aria-hidden="true"></span>Current</span>
+                <span class="entry-date">2021.07 — Present</span>
+                <span class="entry-dur" data-start="2021-07" data-end="now"></span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p class="entry-loc">Wrocław, Poland · Remote</p>
+              <div class="ops-grid">
+                <section class="op">
+                  <h4>Kubernetes &amp; GitOps</h4>
+                  <ul class="bullets">
+                    <li>Designed and maintained production GKE clusters serving millions of requests</li>
+                    <li>Migrated production GKE from Autopilot to Standard, cutting Kubernetes costs by ~40%</li>
+                    <li>Established GitOps for microservices with ArgoCD, Traefik ingress, and SSO middleware</li>
+                    <li>Set up Temporal workflow orchestration with multi-cluster failover</li>
+                  </ul>
+                </section>
+                <section class="op">
+                  <h4>Infrastructure as Code (Pulumi/TypeScript)</h4>
+                  <ul class="bullets">
+                    <li>Implemented IaC for entire GCP infrastructure</li>
+                    <li>Created reusable interfaces/helpers for easier infrastructure maintenance and to speed up infrastructure scalability</li>
+                    <li>Automated drift detection with weekly monitoring and Slack notifications</li>
+                  </ul>
+                </section>
+                <section class="op">
+                  <h4>Jenkins DSL &amp; CI/CD Migration</h4>
+                  <ul class="bullets">
+                    <li>Built Jenkins DSL jobs generator pattern for automated job creation</li>
+                    <li>Migrated CI from Jenkins to GitHub Actions with IAM Workload Identity Federation</li>
+                    <li>Moved CI onto Ubicloud runners</li>
+                    <li>Managed Jenkins agents: RAM/disk optimization, deployer configuration</li>
+                  </ul>
+                </section>
+                <section class="op">
+                  <h4>Packer &amp; Ansible Automation</h4>
+                  <ul class="bullets">
+                    <li>Built Debian 11 base images and deep learning images (CUDA, PyTorch, TensorFlow)</li>
+                    <li>Weekly drift checks for production servers; provisioning playbooks for ML services</li>
+                    <li>Fixed OpenSSH 9+ compatibility issues for Ansible provisioner</li>
+                    <li>Configured cgroup v2 for GPU services; deployed ops-agent fleet-wide</li>
+                    <li>Automated infrastructure backup and disaster recovery</li>
+                  </ul>
+                </section>
+                <section class="op">
+                  <h4>GPU Autoscaling &amp; ML Infrastructure</h4>
+                  <ul class="bullets">
+                    <li>Implemented GPU utilization and memory-based autoscaling for ML services</li>
+                    <li>Created custom AppUtilization metric for ML applications scaling</li>
+                    <li>Configured A100 GPU stacks</li>
+                    <li>Set up Ray clusters for distributed ML</li>
+                  </ul>
+                </section>
+                <section class="op">
+                  <h4>Messaging &amp; Data</h4>
+                  <ul class="bullets">
+                    <li>RabbitMQ migration to CloudAMQP, VPC peering and custom migration</li>
+                    <li>BigQuery data migration and permissions management</li>
+                    <li>Managed CloudSQL PostgreSQL instances with DMS for zero-downtime migrations</li>
+                  </ul>
+                </section>
+                <section class="op">
+                  <h4>DNS &amp; TLS Certificates</h4>
+                  <ul class="bullets">
+                    <li>Cloudflare DNS management and zone rules</li>
+                    <li>Custom CoreDNS paired with Tailscale routing</li>
+                    <li>Automatic provisioning of Let’s Encrypt certificates</li>
+                  </ul>
+                </section>
+                <section class="op">
+                  <h4>Security &amp; Access Management</h4>
+                  <ul class="bullets">
+                    <li>Implemented IAM Workload Identity Federation across all CI pipelines</li>
+                    <li>Automated employee onboarding and offboarding processes</li>
+                    <li>DKIM/SPF configuration for email domains</li>
+                    <li>Conditional IAM access policies</li>
+                    <li>SSO integration for Temporal UI and Grafana</li>
+                  </ul>
+                </section>
+              </div>
+              <div class="alert">
+                <span class="alert-rail" aria-hidden="true"></span>
+                <p class="alert-body"><span class="alert-title">Impact</span> ~40% lower Kubernetes costs after the Autopilot → Standard migration, merge-to-deploy delivery through GitOps, and the platform behind SurferSEO’s AI/ML services</p>
+              </div>
+            </div>
+          </details>
+
+          <!-- Inetum -->
+          <details class="entry reveal">
+            <summary>
+              <span class="entry-num">02</span>
+              <span class="entry-main">
+                <span class="entry-org">Inetum</span>
+                <span class="entry-role">System Administrator / DevOps</span>
+              </span>
+              <span class="entry-meta">
+                <span class="entry-date">2020.05 — 2021.07</span>
+                <span class="entry-dur" data-start="2020-05" data-end="2021-07"></span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p class="entry-loc">Wrocław, Poland · Contract · Banking</p>
+              <ul class="bullets">
+                <li>Managed OpenShift applications in regulated banking environment</li>
+                <li>Created CI/CD pipelines; implemented Ansible automation</li>
+                <li>Carried out production deployments with strict change management</li>
+                <li>Managed legacy banking systems</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- dynak.com -->
+          <details class="entry reveal">
+            <summary>
+              <span class="entry-num">03</span>
+              <span class="entry-main">
+                <span class="entry-org">dynak.com</span>
+                <span class="entry-role">DevOps / SysOps</span>
+              </span>
+              <span class="entry-meta">
+                <span class="entry-date">2019.04 — 2022.03</span>
+                <span class="entry-dur" data-start="2019-04" data-end="2022-03"></span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p class="entry-loc">Wrocław, Poland · Contract / Freelance</p>
+              <ul class="bullets">
+                <li>Linux servers administration for CI/CD environment and client workers for the app</li>
+                <li>Built CI/CD pipelines for testing and production environments</li>
+                <li>Developed smart office application infrastructure; automated daily operations</li>
+                <li>Integrations with Slack/Mattermost</li>
+                <li>Implemented company processes (work hours, managing permissions for devs and clients)</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Opera -->
+          <details class="entry reveal">
+            <summary>
+              <span class="entry-num">04</span>
+              <span class="entry-main">
+                <span class="entry-org">Opera Software AS</span>
+                <span class="entry-role">System Administrator</span>
+              </span>
+              <span class="entry-meta">
+                <span class="entry-date">2018.02 — 2020.04</span>
+                <span class="entry-dur" data-start="2018-02" data-end="2020-04"></span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p class="entry-loc">Wrocław, Poland · Full-time · Data centers</p>
+              <ul class="bullets">
+                <li>Managed and improved data center infrastructure (VMs and bare metal) across multiple environments</li>
+                <li>Managed office and data center networks to provision and supervise infrastructure and software across projects, along with device management for Opera employees</li>
+                <li>Custom solution to provision and manage macOS systems for developers</li>
+                <li>Hardware logistics and provisioning — from transport into the data center, through physical rack setup, network and BMC configuration, to OS preparation for use in the end product</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- dynak.net -->
+          <details class="entry reveal">
+            <summary>
+              <span class="entry-num">05</span>
+              <span class="entry-main">
+                <span class="entry-org">dynak.net</span>
+                <span class="entry-role">Freelancer</span>
+              </span>
+              <span class="entry-meta">
+                <span class="entry-date">2017.04 — 2019.03</span>
+                <span class="entry-dur" data-start="2017-04" data-end="2019-03"></span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p class="entry-loc">Freelance</p>
+              <ul class="bullets">
+                <li>JavaScript development; server deployment automation via Ansible</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Politechnika -->
+          <details class="entry reveal">
+            <summary>
+              <span class="entry-num">06</span>
+              <span class="entry-main">
+                <span class="entry-org">Politechnika Wrocławska</span>
+                <span class="entry-role">System Administrator</span>
+              </span>
+              <span class="entry-meta">
+                <span class="entry-date">2015.09 — 2018.02</span>
+                <span class="entry-dur" data-start="2015-09" data-end="2018-02"></span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </summary>
+            <div class="entry-body">
+              <p class="entry-loc">Wrocław, Poland · Part-time</p>
+              <ul class="bullets">
+                <li>Administered university IT infrastructure</li>
+                <li>User management via Perl scripts interacting with LDAP</li>
+                <li>Administration of Solaris and Sun Ray Server legacy systems, with migration to Linux</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── 04 PROJECTS ─────────────────────────── -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker"><span class="sec-num">04</span> Projects</p>
+          <div class="sec-title-row">
+            <h2 class="sec-title" id="projects-title">Key projects</h2>
+          </div>
+        </header>
+
+        <div class="episodes">
+          <article class="episode reveal">
+            <p class="ep-kicker">Project</p>
+            <p class="ep-num">01</p>
+            <h3 class="ep-title">Kubernetes Platform</h3>
+            <p class="ep-desc">Built staging/production GKE clusters and moved production from Autopilot to Standard, cutting costs by ~40%. Configured microservices with HPA and Ray clusters for distributed ML.</p>
+            <p class="ep-sub">GKE · HPA · Ray</p>
+          </article>
+          <article class="episode reveal">
+            <p class="ep-kicker">Project</p>
+            <p class="ep-num">02</p>
+            <h3 class="ep-title">Jenkins DSL Automation</h3>
+            <p class="ep-desc">Built a jobs generator pattern using Groovy DSL, automated Ansible/Packer pipelines.</p>
+            <p class="ep-sub">Groovy · Ansible · Packer</p>
+          </article>
+          <article class="episode reveal">
+            <p class="ep-kicker">Project</p>
+            <p class="ep-num">03</p>
+            <h3 class="ep-title">GPU Autoscaling</h3>
+            <p class="ep-desc">GPU utilization/memory-based autoscaling, custom metrics, A100 stack configuration.</p>
+            <p class="ep-sub">A100 · Custom metrics · HPA</p>
+          </article>
+          <article class="episode reveal">
+            <p class="ep-kicker">Project</p>
+            <p class="ep-num">04</p>
+            <h3 class="ep-title">CI/CD Modernization</h3>
+            <p class="ep-desc">Moved CI from Jenkins to GitHub Actions with IAM Workload Identity Federation and Ubicloud runners.</p>
+            <p class="ep-sub">GitHub Actions · WIF · Ubicloud</p>
+          </article>
+        </div>
+
+        <div class="cred-grid">
+          <div class="card reveal">
+            <div class="card-head">
+              <span>Education</span>
+            </div>
+            <div class="card-body">
+              <p class="cred-name">Politechnika Wrocławska</p>
+              <p class="cred-meta">Wrocław University of Technology · 2014 — 2019</p>
+            </div>
+          </div>
+          <div class="card reveal">
+            <div class="card-head">
+              <span>Certifications</span>
+            </div>
+            <div class="card-body">
+              <ul class="certs">
+                <li><span class="cert-name">Docker Masters — Entrypoint</span><span class="cert-meta">infoShare Academy · 2022</span></li>
+                <li><span class="cert-name">Praktyczne Aspekty Rozwoju Oprogramowania</span><span class="cert-meta">Nokia · 2016</span></li>
+                <li><span class="cert-name">Sekurak Hacking Party</span><span class="cert-meta">Securitum</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── 05 CONTACT ─────────────────────────── -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-kicker"><span class="sec-num">05</span> Contact</p>
+          <div class="sec-title-row">
+            <h2 class="sec-title" id="contact-title">Get in touch</h2>
+          </div>
+        </header>
+
+        <div class="transmit reveal">
+          <span class="hazard" aria-hidden="true"></span>
+          <div class="transmit-body">
+            <p class="transmit-kicker"><span class="pulse" aria-hidden="true"></span>Email</p>
+            <a class="transmit-email" href="mailto:mikolaj.tumalewicz@gmail.com">mikolaj.tumalewicz<wbr>@gmail.com</a>
+            <div class="hero-actions">
+              <button type="button" class="btn" data-variant="primary" id="copy-email" data-copy="mikolaj.tumalewicz@gmail.com">Copy email</button>
+              <a class="btn" data-variant="nominal" href="https://www.linkedin.com/in/mtumalewicz" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a class="btn" href="assets/mikolaj-tumalewicz-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+            </div>
+            <dl class="kv kv-inline">
+              <div><dt>LinkedIn</dt><dd>linkedin.com/in/mtumalewicz</dd></div>
+              <div><dt>Location</dt><dd>Wrocław, Poland</dd></div>
+              <div><dt>Time zone</dt><dd>Europe/Warsaw</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="end"><span class="end-mark" aria-hidden="true"></span> Wrocław, Poland</span>
+      <span>© <span id="year">2026</span> Mikołaj Tumalewicz</span>
+      <a href="#profile" class="footer-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-mark" aria-hidden="true"></span>
+    <span class="toast-msg">Email copied</span>
+  </div>
+</body>
+</html>
